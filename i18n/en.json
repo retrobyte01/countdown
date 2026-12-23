@@ -1,0 +1,71 @@
+{
+  "widget.title": "Countdown",
+  "widget.emptyTooltip": "Countdown — click to add a target date",
+  "widget.tooltipDueNow": "%1 — happening now",
+  "widget.tooltipPast": "%1 — passed %2 ago",
+  "widget.tooltipUpcoming": "%1 — %2 remaining (%3)",
+  "widget.tooltipMore": {
+    "one": " (+%1 more)",
+    "other": " (+%1 more)"
+  },
+  "empty.heading": "No countdowns yet",
+  "empty.body": "Track deadlines, trips, or milestones right from your bar.",
+  "empty.action": "Add countdown",
+  "unit.days": "DAYS",
+  "unit.hours": "HRS",
+  "unit.minutes": "MIN",
+  "unit.seconds": "SEC",
+  "status.now": "Target reached!",
+  "status.past": "Passed %1 ago",
+  "status.upcoming": "In %1",
+  "status.progress": "%1% elapsed",
+  "status.nightsToday": "Same day (0 nights)",
+  "status.nightsRemaining": {
+    "one": "%1 night remaining",
+    "other": "%1 nights remaining"
+  },
+  "status.nightsAgo": {
+    "one": "%1 night ago",
+    "other": "%1 nights ago"
+  },
+  "list.heading": "All countdowns (%1)",
+  "list.now": "Now",
+  "action.add": "Add",
+  "action.edit": "Edit",
+  "action.delete": "Delete",
+  "action.clear": "Clear",
+  "action.save": "Save",
+  "action.cancel": "Cancel",
+  "form.headingAdd": "Add countdown",
+  "form.headingEdit": "Edit countdown",
+  "form.presetsLabel": "Quick select",
+  "form.titleLabel": "Label (optional)",
+  "form.titlePlaceholder": "e.g. Trip to Tokyo",
+  "form.dateLabel": "Date (YYYY-MM-DD)",
+  "form.datePlaceholder": "2027-01-01",
+  "form.timeLabel": "Time (24h)",
+  "form.timePlaceholder": "00:00",
+  "form.preset1d": "+1d",
+  "form.preset7d": "+7d",
+  "form.preset30d": "+30d",
+  "form.presetNewYear": "New Year",
+  "form.previewUpcoming": "%1 remaining · %2",
+  "form.previewPast": "%1 ago · %2",
+  "form.previewNow": "Happening now · %1",
+  "form.errorInvalidDate": "Enter a valid date as YYYY-MM-DD.",
+  "form.errorInvalidTime": "Enter a valid 24-hour time as HH:MM.",
+  "form.errorLimitReached": "Maximum of %1 countdowns reached.",
+  "duration.lessThanMinute": "<1 min",
+  "duration.days": {
+    "one": "%1 day",
+    "other": "%1 days"
+  },
+  "duration.hours": {
+    "one": "%1 hr",
+    "other": "%1 hrs"
+  },
+  "duration.minutes": {
+    "one": "%1 min",
+    "other": "%1 min"
+  }
+}

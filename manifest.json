@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "dih.countdown",
+  "name": "Countdown",
+  "version": "1.2.0",
+  "author": "dih",
+  "description": "Track one or more countdowns to deadlines, trips, and events from the bar with live hours, minutes, and seconds in a popup",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Countdown",
+    "description": "Track multiple countdowns to target dates and times",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
